@@ -1,1 +1,1 @@
- [[Pagina Teste|Home]] 
+ [Home] 
